@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Colour, type, spacing and component decisions for Haluk’s Page.">
+  <title>Style guide · Haluk's Page</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">Haluk's Page</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="styleguide.html" aria-current="page">Style guide</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container main-layout" tabindex="-1">
+    <section class="stack">
+      <h1>Style guide</h1>
+      <p>A readable portfolio for classmates, instructors and visitors looking for project examples.</p>
+    </section>
+    <section class="stack" aria-labelledby="colour-title">
+      <h2 id="colour-title">Colours and contrast</h2>
+      <p>Text pairings meet 4.5:1. The focus ring exceeds 3:1 on both surfaces.</p>
+      <ul class="samples">
+        <li class="card"><span class="swatch" style="background: var(--color-text)"></span><strong><code>--color-text</code></strong><span>#252726</span><p>Body text on background 13.79:1, on surface 15.03:1</p></li>
+        <li class="card"><span class="swatch" style="background: var(--color-bg)"></span><strong><code>--color-bg</code></strong><span>#f7f5ef</span><p>Background with body text 13.79:1</p></li>
+        <li class="card"><span class="swatch" style="background: var(--color-surface)"></span><strong><code>--color-surface</code></strong><span>#ffffff</span><p>Card surface with body text 15.03:1</p></li>
+        <li class="card"><span class="swatch" style="background: var(--color-brand)"></span><strong><code>--color-brand</code></strong><span>#264e40</span><p>Brand on background 8.58:1, on surface 9.35:1</p></li>
+        <li class="card"><span class="swatch" style="background: var(--color-accent)"></span><strong><code>--color-accent</code></strong><span>#8b461f</span><p>Link and focus colour on background 6.43:1, on surface 7.01:1</p></li>
+      </ul>
+    </section>
+    <section class="stack" aria-labelledby="type-title">
+      <h2 id="type-title">Typography</h2>
+      <p>System sans serif keeps body text familiar and loads locally. Georgia distinguishes headings. Paragraphs are capped at 64ch.</p>
+      <ul class="stack">
+        <li><span class="scale-label type-h1">Page title</span> · <code>--type-h1</code> · 2–4rem</li>
+        <li><span class="scale-label type-h2">Section title</span> · <code>--type-h2</code> · 1.5–2.25rem</li>
+        <li><span class="scale-label type-h3">Card title</span> · <code>--type-h3</code> · 1.125–1.5rem</li>
+        <li>Body text · <code>--type-body</code> · 1rem</li>
+      </ul>
+    </section>
+    <section class="stack" aria-labelledby="spacing-title">
+      <h2 id="spacing-title">Spacing</h2>
+      <p>Margins, padding and gaps use the following values, zero or automatic centring.</p>
+      <ul class="stack">
+        <li><code>--space-1</code> · 0.25rem <span class="space-sample" style="width: var(--space-1)"></span></li>
+        <li><code>--space-2</code> · 0.5rem <span class="space-sample" style="width: var(--space-2)"></span></li>
+        <li><code>--space-3</code> · 1rem <span class="space-sample" style="width: var(--space-3)"></span></li>
+        <li><code>--space-4</code> · 1.5rem <span class="space-sample" style="width: var(--space-4)"></span></li>
+        <li><code>--space-5</code> · 2.5rem <span class="space-sample" style="width: var(--space-5)"></span></li>
+        <li><code>--space-6</code> · 4rem <span class="space-sample" style="width: var(--space-6)"></span></li>
+      </ul>
+    </section>
+    <section class="stack" aria-labelledby="components-title">
+      <h2 id="components-title">Components and states</h2>
+      <div class="card">
+        <h3>Button</h3>
+        <div class="actions">
+          <button type="button" class="button">Default</button>
+          <button type="button" class="button hover-example">Hover example</button>
+          <button type="button" class="button focus-example">Focus example</button>
+          <button type="button" class="button" disabled>Disabled</button>
+        </div>
+        <p>Hover over the default button or focus it with Tab to see the actual states.</p>
+      </div>
+      <div class="card">
+        <h3>Navigation</h3>
+        <p>The current page is bold and underlined. Hover applies the underline and lighter background. Keyboard focus adds the outline.</p>
+        <nav aria-label="Navigation example"><ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="styleguide.html" aria-current="page">Style guide</a></li>
+        </ul></nav>
+      </div>
+      <div class="card">
+        <h3>Field</h3>
+        <div class="field">
+          <label for="example-topic">Default field</label>
+          <select id="example-topic"><option>Algorithms</option><option>Web accessibility</option></select>
+        </div>
+        <div class="field">
+          <label for="disabled-topic">Disabled field</label>
+          <select id="disabled-topic" disabled><option>Choose a topic</option></select>
+        </div>
+        <p>Focus the default field with Tab to see its outline.</p>
+      </div>
+      <article class="card">
+        <h3>Card</h3>
+        <p>A surface with a heading and optional link. Only the link receives focus.</p>
+        <a href="projects.html">See cards on the projects page</a>
+      </article>
+    </section>
+    <section class="stack" aria-labelledby="breakpoints-title">
+      <h2 id="breakpoints-title">Breakpoints</h2>
+      <dl class="stack">
+        <div><dt><strong>Below 48rem</strong></dt><dd>One reading column and a wrapping navigation.</dd></div>
+        <div><dt><strong>48rem</strong></dt><dd>The intro and figure fit side by side, and cards get two columns.</dd></div>
+        <div><dt><strong>72rem</strong></dt><dd>Three cards fit across, with more space between sections.</dd></div>
+      </dl>
+      <p>Shared tokens live in <code>styles.css</code>. The two media queries use rem directly because CSS custom properties cannot be used as media-query values.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><p>Haluk · <a href="contact.html">Contact and GitHub profile</a></p></div>
+  </footer>
+</body>
+</html>

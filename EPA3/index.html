@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Haluk’s student portfolio about web development, algorithms and games.">
+  <title>Home · Haluk's Page</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">Haluk's Page</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="styleguide.html">Style guide</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container main-layout" tabindex="-1">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="stack">
+        <h1 id="intro-title">Hi, I’m Haluk.</h1>
+        <p>I study software development. I use this site to share what I build and the websites I find useful.</p>
+        <div class="actions">
+          <a class="button" href="projects.html">Explore my projects</a>
+          <a href="about.html">About me</a>
+        </div>
+      </div>
+      <figure>
+        <img src="img/matchlab.jpg" alt="MatchLab dashboard with charts comparing algorithms" width="1265" height="712">
+        <figcaption>MatchLab, an experiment in comparing algorithms and data structures.</figcaption>
+      </figure>
+    </section>
+    <section class="stack" aria-labelledby="work-title">
+      <h2 id="work-title">What I’m working on</h2>
+      <ul class="cards">
+        <li><article class="card">
+          <h3>MatchLab</h3>
+          <p>An educational tool that runs the same tasks on different algorithms and compares the results.</p>
+          <a href="projects.html?topic=algorithms#results">See the MatchLab project</a>
+        </article></li>
+        <li><article class="card">
+          <h3>Campus Café accessibility</h3>
+          <p>Two course pages repaired with semantic HTML, readable colours and native form controls.</p>
+          <a href="projects.html?topic=web#results">See the Campus Café project</a>
+        </article></li>
+        <li><article class="card">
+          <h3>Websites I use</h3>
+          <p>I use Metacritic to get a first impression of a game and compare reviews.</p>
+          <a href="about.html#websites">Read my website notes</a>
+        </article></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><p>Haluk · <a href="contact.html">Contact and GitHub profile</a></p></div>
+  </footer>
+</body>
+</html>

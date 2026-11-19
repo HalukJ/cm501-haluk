@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selected course projects by Haluk.">
+  <title>Projects · Haluk's Page</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">Haluk's Page</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="styleguide.html">Style guide</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container main-layout" tabindex="-1">
+    <section class="stack">
+      <h1>Projects</h1>
+      <p>Browse my course projects by topic.</p>
+      <form class="stack" action="projects.html#results" method="get">
+        <div class="field">
+          <label for="topic">Project topic (required)</label>
+          <select id="topic" name="topic" required>
+            <option value="">Choose a topic</option>
+            <option value="all">All projects</option>
+            <option value="algorithms">Algorithms</option>
+            <option value="web">Web accessibility</option>
+          </select>
+        </div>
+        <div><button class="button" type="submit">Show projects</button></div>
+      </form>
+    </section>
+    <section class="stack" id="results" aria-labelledby="results-title">
+      <h2 id="results-title">Project list</h2>
+      <p id="filter-result">Showing all projects.</p>
+      <ul class="cards">
+        <li data-topic="algorithms"><article class="card">
+          <h3>MatchLab</h3>
+          <p>A comparison of sorting algorithms and data structures under repeatable workloads.</p>
+          <figure>
+            <img src="img/matchlab.jpg" alt="MatchLab dashboard with charts comparing algorithms" width="1265" height="712" loading="lazy">
+            <figcaption>Results are shown for the same workload.</figcaption>
+          </figure>
+        </article></li>
+        <li data-topic="web"><article class="card">
+          <h3>Campus Café accessibility</h3>
+          <p>Repaired the menu and contact pages in EPA 2, including their headings, links, contrast and form labels.</p>
+          <p>Repair dated <time datetime="2026-11-04">4 November 2026</time>.</p>
+          <a href="https://github.com/HalukJ/cm501-haluk/tree/main/EPA2">Browse the Campus Café repair on GitHub</a>
+        </article></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container"><p>Haluk · <a href="contact.html">Contact and GitHub profile</a></p></div>
+  </footer>
+</body>
+</html>
