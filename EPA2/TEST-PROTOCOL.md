@@ -72,10 +72,21 @@ Repaired placeholder text `#767676` on white is 4.54:1. These are explicit CSS c
 | Keyboard only | Use Tab/Shift+Tab and Enter; check skip link, navigation, form, native errors, footer and map for visible focus and traps. | NOT COMPLETED: ______ |
 | Screen reader | Record tool/version; read headings, menu prices and special; complete the form and inspect error announcements. | NOT RUN: ______ |
 | 200% browser zoom | Check reading, controls and clipped or lost content on both pages. | NOT RUN: ______ |
-| Session 4 peer test | Record peer initials, date, tasks, difficulties and any resulting repairs. | NOT COMPLETED: ______ |
+| Session 4 peer test | Review by Yavuz Eren Yasar. | Report received: [peer-test-haluk.pdf](peer-test-haluk.pdf). Findings recorded below; fixes pending. |
 | GitHub Pages | Open the deployed menu/contact pages and check links/assets. | NOT CHECKED: ______ |
 
 The original fixed-width layout is retained because the starter README assigns layout/responsiveness to EPA 3. Reflow and zoom conformance are not claimed. The form still uses the starter's example URL, so there is no verified working subscription/reservation service. Phone/email links also retain the original example details.
+
+### Peer review report (Part C4)
+
+The attached [peer test sheet](peer-test-haluk.pdf) was supplied by the student. The tester is Yavuz Eren Yasar and the sheet lists Narrator. The date field is blank.
+
+| Peer finding | Criterion / severity recorded on the sheet | Response |
+|---|---|---|
+| The embedded Google map loads immediately, takes many Tab steps and shows Munich rather than the café address. | 2.4.3 Focus Order / Serious | Proposed repair: replace the iframe with a clearly named link to the address. Not yet applied. |
+| The whole main area gets a blue outline after using the skip link. | No criterion supplied / Minor | Review focus styling for the main target while keeping keyboard focus visible. Not yet applied. |
+
+The peer praised the clean HTML and visible form labels. Their first suggested change is replacing the map with an address link. The peer's observations are retained in the PDF; the earlier local test results above have not been replaced by them.
 
 ## 4. Limits of automated checks
 
