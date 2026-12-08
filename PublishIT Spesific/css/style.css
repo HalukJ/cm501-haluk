@@ -1,0 +1,579 @@
+/* =========================================================
+   PublishIT · Home · Version A (plain CSS)
+   All colours live in the two token blocks below.
+   ========================================================= */
+
+/* ---------- Tokens: light (default) ---------- */
+:root {
+  /* Colours */
+  --color-text: #2b211b;
+  --color-bg: #fbf7f2;
+  --color-surface: #ffffff;
+  --color-brand: #6b2e1f;
+  --color-accent: #9c4520;
+  --color-on-accent: #ffffff;
+  --color-focus: #1d4ed8;
+  --color-error: #b42318;
+  --color-header-bg: #6b2e1f;
+  --color-header-text: #fbf7f2;
+  --color-header-focus: #fbf7f2;
+  --color-border-subtle: color-mix(in srgb, var(--color-text) 20%, transparent);
+  --color-cover-fantasy: #2f4a3a;
+  --color-cover-drama: #5a2a3a;
+  --color-cover-scifi: #1f3550;
+  --color-cover-text: #fbf7f2;
+  --color-spine: rgb(0 0 0 / 0.25);
+  --color-highlight: #f6e9dc;
+
+  /* Fonts */
+  --font-read: Georgia, "Times New Roman", serif;
+  --font-ui: system-ui, sans-serif;
+  --size-body: 1.125rem;
+  --size-h1: 2.5rem;
+  --size-h2: 1.75rem;
+  --size-h3: 1.25rem;
+  --size-small: 0.875rem;
+  --size-logo: 1.5rem;
+  --size-cite: 1.75rem;
+  --line-height: 1.6;
+  --line-height-heading: 1.2;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 2rem;
+  --space-5: 4rem;
+
+  /* Shape */
+  --radius: 0.5rem;
+  --radius-book: 0.25rem 0.5rem 0.5rem 0.25rem;
+  --shadow: 0 1px 3px rgb(0 0 0 / 0.15);
+  --shadow-book: 4px 4px 0 rgb(0 0 0 / 0.2);
+  --shadow-book-hover: 6px 8px 0 rgb(0 0 0 / 0.25);
+  --spine-width: 0.75rem;
+  --chapter-line-width: 3rem;
+  --duration-hover: 150ms;
+  --card-border: none;
+
+  color-scheme: light dark;
+}
+
+/* ---------- Tokens: dark ---------- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-text: #f1e7dc;
+    --color-bg: #241a14;
+    --color-surface: #3b2a20;
+    --color-brand: #e8b9a6;
+    --color-accent: #f0a77e;
+    --color-on-accent: #241a14;
+    --color-focus: #9cc3ff;
+    --color-error: #ff9b8f;
+    --color-header-bg: #1a120d;
+    --color-header-text: #f1e7dc;
+    --color-header-focus: #9cc3ff;
+    --color-highlight: #4a3527;
+
+    --shadow: none;
+    --card-border: 1px solid var(--color-border-subtle);
+  }
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-read);
+  font-size: var(--size-body);
+  line-height: var(--line-height);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-read);
+  color: var(--color-brand);
+  line-height: var(--line-height-heading);
+}
+
+h1 { font-size: var(--size-h1); }
+h2 { font-size: var(--size-h2); margin-block-end: var(--space-3); }
+h3 { font-size: var(--size-h3); }
+
+/* Chapter heading: short accent line under every h2 */
+h2::after {
+  content: "";
+  display: block;
+  width: var(--chapter-line-width);
+  height: 3px;
+  margin-block-start: var(--space-2);
+  background: var(--color-accent);
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Links */
+a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Focus ring (same for links, buttons, fields, summary, table box) */
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+/* Hidden text for screen readers */
+.visually-hidden,
+.skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Skip link: visible top left on focus */
+.skip-link:focus {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-2);
+  z-index: 1;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-surface);
+  border-radius: var(--radius);
+  font-family: var(--font-ui);
+}
+
+/* ---------- Buttons ---------- */
+button,
+.button {
+  display: inline-block;
+  padding: var(--space-2) var(--space-3);
+  border: none;
+  border-radius: var(--radius);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-family: var(--font-ui);
+  font-size: var(--size-body);
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled),
+.button:hover {
+  background: var(--color-brand);
+  color: var(--color-on-accent);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---------- 1 · Header + nav ---------- */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  background: var(--color-header-bg);
+  color: var(--color-header-text);
+}
+
+.site-header a,
+.site-footer a {
+  color: var(--color-header-text);
+}
+
+.site-header :focus-visible,
+.site-footer :focus-visible {
+  outline-color: var(--color-header-focus);
+}
+
+.logo {
+  font-family: var(--font-read);
+  font-size: var(--size-logo);
+  font-weight: bold;
+}
+
+.site-header a {
+  text-decoration: none;
+}
+
+.site-header a:hover {
+  text-decoration: underline;
+}
+
+.account {
+  font-family: var(--font-ui);
+}
+
+.main-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  font-family: var(--font-ui);
+}
+
+.main-nav [aria-current="page"] {
+  font-weight: bold;
+  border-bottom: 3px solid currentColor;
+}
+
+/* ---------- Main ---------- */
+main {
+  padding: var(--space-3);
+}
+
+main > * + * {
+  margin-block-start: var(--space-5);
+}
+
+/* ---------- 2 · Hero ---------- */
+.hero {
+  background: var(--color-surface);
+  padding: var(--space-4);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-book);
+}
+
+.hero > * + * {
+  margin-block-start: var(--space-3);
+}
+
+.hero cite {
+  display: block;
+  font-family: var(--font-read);
+  font-style: italic;
+  font-size: var(--size-cite);
+  line-height: var(--line-height-heading);
+}
+
+.hero-progress {
+  display: grid;
+  gap: var(--space-1);
+}
+
+.hero-progress progress {
+  width: 100%;
+  accent-color: var(--color-accent);
+}
+
+/* ---------- 6 · Notice boxes ---------- */
+.notice {
+  background: var(--color-surface);
+  padding: var(--space-3);
+  border-radius: var(--radius);
+}
+
+main > .notice + .notice {
+  margin-block-start: var(--space-3);
+}
+
+.notice-info {
+  border-left: 4px solid var(--color-focus);
+}
+
+.notice-warning {
+  border-left: 4px solid var(--color-accent);
+}
+
+/* ---------- 3 · Card grid + card ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+/* Each card is a book cover */
+.card {
+  position: relative;
+  overflow: hidden; /* clips the spine to the rounded corners */
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: var(--space-2);
+  aspect-ratio: 2 / 3;
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-4);
+  color: var(--color-cover-text);
+  border-radius: var(--radius-book);
+  box-shadow: var(--shadow-book);
+  border: var(--card-border);
+  transition: transform var(--duration-hover), box-shadow var(--duration-hover);
+}
+
+.cover-fantasy { background: var(--color-cover-fantasy); }
+.cover-drama { background: var(--color-cover-drama); }
+.cover-scifi { background: var(--color-cover-scifi); }
+
+/* Spine on the left */
+.card::before {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: var(--spine-width);
+  background: var(--color-spine);
+}
+
+.card:hover {
+  transform: translateY(calc(-1 * var(--space-1)));
+  box-shadow: var(--shadow-book-hover);
+}
+
+.genre {
+  justify-self: start;
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--color-cover-text);
+  border-radius: var(--radius);
+  font-family: var(--font-ui);
+  font-size: var(--size-small);
+}
+
+.card h3 {
+  align-self: center;
+  text-align: center;
+  font-family: var(--font-read);
+  font-size: var(--size-h3);
+  color: var(--color-cover-text);
+}
+
+.card h3 a {
+  color: var(--color-cover-text);
+  text-decoration: none;
+}
+
+.author {
+  text-align: center;
+  font-size: var(--size-small);
+}
+
+/* Focus ring on the whole card, on the page background */
+.card a:focus-visible {
+  outline: none;
+}
+
+.card:has(a:focus-visible) {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: box-shadow var(--duration-hover);
+  }
+
+  .card:hover {
+    transform: none;
+  }
+}
+
+/* ---------- 4 · Price table ---------- */
+.table-box {
+  position: relative; /* keeps the hidden "yes"/"no" text inside the scroll box */
+  overflow-x: auto;
+  border-radius: var(--radius);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+  font-family: var(--font-ui);
+}
+
+caption {
+  text-align: left;
+  padding-block-end: var(--space-2);
+}
+
+th,
+td {
+  padding: var(--space-2);
+  border: 1px solid var(--color-border-subtle);
+  text-align: left;
+  vertical-align: top;
+}
+
+/* "Your plan" column */
+.your-plan {
+  background: var(--color-highlight);
+}
+
+.your-plan-head {
+  border-top: 4px solid var(--color-accent);
+}
+
+/* ---------- 5 · Form ---------- */
+.book-form {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+  background: var(--color-surface);
+  padding: var(--space-3);
+  border-radius: var(--radius);
+}
+
+.field {
+  display: grid;
+  gap: var(--space-1);
+  width: 100%;
+}
+
+label {
+  font-family: var(--font-ui);
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: var(--space-2);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-text);
+  border-radius: var(--radius);
+  font-family: var(--font-ui);
+  font-size: var(--size-body);
+}
+
+input[aria-invalid="true"] {
+  border: 2px solid var(--color-error);
+}
+
+.error {
+  color: var(--color-error);
+  font-family: var(--font-ui);
+}
+
+/* ---------- 7 · Accordion ---------- */
+details + details {
+  margin-block-start: var(--space-2);
+}
+
+summary {
+  padding: var(--space-2);
+  font-family: var(--font-ui);
+  font-weight: bold;
+  cursor: pointer;
+}
+
+summary:hover {
+  text-decoration: underline;
+}
+
+details p {
+  padding: 0 var(--space-2) var(--space-2);
+}
+
+/* ---------- 8 · Footer ---------- */
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  background: var(--color-header-bg);
+  color: var(--color-header-text);
+  font-family: var(--font-ui);
+}
+
+.site-footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+/* ---------- ≥ 40rem: two cards of 16rem + gap fit ---------- */
+@media (min-width: 40rem) {
+  .site-header {
+    padding: var(--space-3) var(--space-4);
+  }
+
+  main {
+    padding: var(--space-4);
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- ≥ 64rem: three cards of 16rem fit ---------- */
+@media (min-width: 64rem) {
+  main {
+    max-width: 64rem;
+    margin-inline: auto;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .hero p,
+  .book-form {
+    max-width: 65ch;
+  }
+
+  /* Hero as an open book: two pages side by side */
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "book title"
+      "book progress"
+      "book button";
+    row-gap: var(--space-3);
+    align-content: center;
+  }
+
+  .hero > * + * {
+    margin-block-start: 0;
+  }
+
+  .hero h1 { grid-area: title; }
+  .hero-progress { grid-area: progress; }
+  .hero .button { grid-area: button; justify-self: start; }
+
+  .hero h1,
+  .hero-progress,
+  .hero .button {
+    margin-inline-start: var(--space-4);
+  }
+
+  .hero-book {
+    grid-area: book;
+    align-self: center;
+    text-align: center;
+    padding-inline-end: var(--space-4);
+    border-right: 1px solid var(--color-border-subtle);
+    height: 100%;
+    display: grid;
+    align-content: center;
+  }
+}

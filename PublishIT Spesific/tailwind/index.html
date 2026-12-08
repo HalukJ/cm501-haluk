@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" class="scheme-light-dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home · PublishIT</title>
+  <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="bg-bg text-text font-read text-body">
+  <a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-1 focus:py-2 focus:px-3 focus:bg-surface focus:rounded-base font-ui text-accent underline decoration-1 hover:decoration-2 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus" href="#main">Skip to main content</a>
+
+  <header class="flex flex-wrap justify-between items-center gap-3 p-3 md:px-4 bg-header-bg text-header-text">
+    <a class="font-read text-logo font-bold text-header-text no-underline hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-header-focus" href="#">PublishIT</a>
+    <nav aria-label="Main">
+      <ul class="flex flex-wrap gap-3 font-ui">
+        <li><a class="font-bold border-b-3 border-current text-header-text no-underline hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-header-focus" href="#" aria-current="page">Home</a></li>
+        <li><a class="text-header-text no-underline hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-header-focus" href="#">Library</a></li>
+        <li><a class="text-header-text no-underline hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-header-focus" href="#">Write</a></li>
+      </ul>
+    </nav>
+    <a class="font-ui text-header-text no-underline hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-header-focus" href="#">Haluk</a>
+  </header>
+
+  <main id="main" class="p-3 md:p-4 lg:max-w-page lg:mx-auto space-y-5">
+    <section aria-labelledby="hero-title" class="bg-surface p-4 rounded-base shadow-book space-y-3 lg:grid lg:grid-cols-2 lg:gap-y-3 lg:space-y-0">
+      <h1 id="hero-title" class="font-read text-h1 font-bold text-brand lg:col-start-2 lg:row-start-1 lg:ms-4">Continue reading</h1>
+      <p class="lg:max-w-text lg:col-start-1 lg:row-start-1 lg:row-span-3 lg:flex lg:flex-col lg:justify-center lg:text-center lg:pe-4 lg:border-r lg:border-border-subtle"><cite class="block font-read italic text-cite">Harmes Hell – The Birth Of Light</cite> by Haluk Şenocak</p>
+      <div class="grid gap-1 lg:col-start-2 lg:row-start-2 lg:ms-4">
+        <label for="reading-progress" class="font-ui font-bold">Page 42 of 310</label>
+        <progress id="reading-progress" value="42" max="310" class="w-full accent-accent"></progress>
+      </div>
+      <a class="inline-block py-2 px-3 rounded-base bg-accent text-on-accent font-ui font-bold no-underline cursor-pointer hover:bg-brand focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus justify-self-start lg:col-start-2 lg:row-start-3 lg:ms-4" href="#">Continue reading</a>
+    </section>
+
+    <aside role="note" class="mb-3 bg-surface p-3 rounded-base border-l-4 border-focus">
+      <p><strong>Info:</strong> Books shared with you appear in your library.</p>
+    </aside>
+    <aside role="note" class="bg-surface p-3 rounded-base border-l-4 border-accent">
+      <p><strong>Warning:</strong> You have used 3 of 4 uploaded books.</p>
+    </aside>
+
+    <section aria-labelledby="library-title">
+      <h2 id="library-title" class="font-read text-h2 font-bold text-brand mb-3 after:block after:w-chapter after:mt-2 after:border-t-3 after:border-accent">Your library</h2>
+      <ul class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <li>
+          <article class="relative overflow-hidden flex flex-col justify-between gap-2 aspect-2/3 p-3 pl-4 text-cover-text rounded-book shadow-book transition hover:shadow-book-hover motion-safe:hover:-translate-y-1 border border-cover-border before:absolute before:inset-y-0 before:left-0 before:w-spine before:bg-spine has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-focus bg-cover-fantasy">
+            <p class="self-start py-1 px-2 border border-cover-text rounded-base font-ui text-small">Genre: Fantasy</p>
+            <h3 class="text-center font-read text-h3 font-bold text-cover-text"><a class="text-cover-text no-underline focus-visible:outline-none" href="#">Harmes Hell – The Heir</a></h3>
+            <p class="text-center text-small">by Haluk Şenocak</p>
+          </article>
+        </li>
+        <li>
+          <article class="relative overflow-hidden flex flex-col justify-between gap-2 aspect-2/3 p-3 pl-4 text-cover-text rounded-book shadow-book transition hover:shadow-book-hover motion-safe:hover:-translate-y-1 border border-cover-border before:absolute before:inset-y-0 before:left-0 before:w-spine before:bg-spine has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-focus bg-cover-drama">
+            <p class="self-start py-1 px-2 border border-cover-text rounded-base font-ui text-small">Genre: Drama</p>
+            <h3 class="text-center font-read text-h3 font-bold text-cover-text"><a class="text-cover-text no-underline focus-visible:outline-none" href="#">Mother Earth</a></h3>
+            <p class="text-center text-small">by Haluk Şenocak</p>
+          </article>
+        </li>
+        <li>
+          <article class="relative overflow-hidden flex flex-col justify-between gap-2 aspect-2/3 p-3 pl-4 text-cover-text rounded-book shadow-book transition hover:shadow-book-hover motion-safe:hover:-translate-y-1 border border-cover-border before:absolute before:inset-y-0 before:left-0 before:w-spine before:bg-spine has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-focus bg-cover-scifi">
+            <p class="self-start py-1 px-2 border border-cover-text rounded-base font-ui text-small">Genre: Action &amp; Sci-Fi</p>
+            <h3 class="text-center font-read text-h3 font-bold text-cover-text"><a class="text-cover-text no-underline focus-visible:outline-none" href="#">The Last Score</a></h3>
+            <p class="text-center text-small">by Haluk Şenocak</p>
+          </article>
+        </li>
+        <li>
+          <article class="relative overflow-hidden flex flex-col justify-between gap-2 aspect-2/3 p-3 pl-4 text-cover-text rounded-book shadow-book transition hover:shadow-book-hover motion-safe:hover:-translate-y-1 border border-cover-border before:absolute before:inset-y-0 before:left-0 before:w-spine before:bg-spine has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-focus bg-cover-drama">
+            <p class="self-start py-1 px-2 border border-cover-text rounded-base font-ui text-small">Genre: Drama</p>
+            <h3 class="text-center font-read text-h3 font-bold text-cover-text"><a class="text-cover-text no-underline focus-visible:outline-none" href="#">The Long Walk</a></h3>
+            <p class="text-center text-small">by Stephen King</p>
+          </article>
+        </li>
+        <li>
+          <article class="relative overflow-hidden flex flex-col justify-between gap-2 aspect-2/3 p-3 pl-4 text-cover-text rounded-book shadow-book transition hover:shadow-book-hover motion-safe:hover:-translate-y-1 border border-cover-border before:absolute before:inset-y-0 before:left-0 before:w-spine before:bg-spine has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-focus bg-cover-fantasy">
+            <p class="self-start py-1 px-2 border border-cover-text rounded-base font-ui text-small">Genre: Fantasy</p>
+            <h3 class="text-center font-read text-h3 font-bold text-cover-text"><a class="text-cover-text no-underline focus-visible:outline-none" href="#">A Game of Thrones</a></h3>
+            <p class="text-center text-small">by George R. R. Martin</p>
+          </article>
+        </li>
+        <li>
+          <article class="relative overflow-hidden flex flex-col justify-between gap-2 aspect-2/3 p-3 pl-4 text-cover-text rounded-book shadow-book transition hover:shadow-book-hover motion-safe:hover:-translate-y-1 border border-cover-border before:absolute before:inset-y-0 before:left-0 before:w-spine before:bg-spine has-focus-visible:outline-3 has-focus-visible:outline-offset-3 has-focus-visible:outline-focus bg-cover-fantasy">
+            <p class="self-start py-1 px-2 border border-cover-text rounded-base font-ui text-small">Genre: Fantasy</p>
+            <h3 class="text-center font-read text-h3 font-bold text-cover-text"><a class="text-cover-text no-underline focus-visible:outline-none" href="#">A Clash of Kings</a></h3>
+            <p class="text-center text-small">by George R. R. Martin</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="plans-title">
+      <h2 id="plans-title" class="font-read text-h2 font-bold text-brand mb-3 after:block after:w-chapter after:mt-2 after:border-t-3 after:border-accent">Plans</h2>
+      <div class="relative overflow-x-auto rounded-base focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus" role="region" aria-label="Plans table" tabindex="0">
+        <table class="w-full border-collapse bg-surface font-ui">
+          <caption class="text-left pb-2">PublishIT plans, price per month</caption>
+          <colgroup>
+            <col span="3">
+            <col class="bg-highlight">
+          </colgroup>
+          <thead>
+            <tr>
+              <td class="p-2 border border-border-subtle text-left align-top"></td>
+              <th scope="col" class="p-2 border border-border-subtle text-left align-top">Free</th>
+              <th scope="col" class="p-2 border border-border-subtle text-left align-top">Pro Reader</th>
+              <th scope="col" class="p-2 border border-border-subtle text-left align-top border-t-4 border-t-accent">Pro Writer (your plan)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" class="p-2 border border-border-subtle text-left align-top">Price</th>
+              <td class="p-2 border border-border-subtle text-left align-top">0 €</td>
+              <td class="p-2 border border-border-subtle text-left align-top">10 €</td>
+              <td class="p-2 border border-border-subtle text-left align-top">5 €</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-2 border border-border-subtle text-left align-top">Uploaded books</th>
+              <td class="p-2 border border-border-subtle text-left align-top">4</td>
+              <td class="p-2 border border-border-subtle text-left align-top">unlimited</td>
+              <td class="p-2 border border-border-subtle text-left align-top">4</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-2 border border-border-subtle text-left align-top">Read books shared with you</th>
+              <td class="p-2 border border-border-subtle text-left align-top"><span aria-hidden="true">✓</span><span class="sr-only">yes</span></td>
+              <td class="p-2 border border-border-subtle text-left align-top"><span aria-hidden="true">✓</span><span class="sr-only">yes</span></td>
+              <td class="p-2 border border-border-subtle text-left align-top"><span aria-hidden="true">✓</span><span class="sr-only">yes</span></td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-2 border border-border-subtle text-left align-top">Write and share your own books</th>
+              <td class="p-2 border border-border-subtle text-left align-top">1 book</td>
+              <td class="p-2 border border-border-subtle text-left align-top"><span aria-hidden="true">—</span><span class="sr-only">no</span></td>
+              <td class="p-2 border border-border-subtle text-left align-top">unlimited</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-2 border border-border-subtle text-left align-top">Choose a plan</th>
+              <td class="p-2 border border-border-subtle text-left align-top"><button type="button" class="inline-block py-2 px-3 rounded-base bg-accent text-on-accent font-ui font-bold no-underline cursor-pointer enabled:hover:bg-brand disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus">Choose Free</button></td>
+              <td class="p-2 border border-border-subtle text-left align-top"><button type="button" class="inline-block py-2 px-3 rounded-base bg-accent text-on-accent font-ui font-bold no-underline cursor-pointer enabled:hover:bg-brand disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus">Choose Pro Reader</button></td>
+              <td class="p-2 border border-border-subtle text-left align-top"><button type="button" class="inline-block py-2 px-3 rounded-base bg-accent text-on-accent font-ui font-bold no-underline cursor-pointer enabled:hover:bg-brand disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus" disabled>Current plan</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="new-book-title">
+      <h2 id="new-book-title" class="font-read text-h2 font-bold text-brand mb-3 after:block after:w-chapter after:mt-2 after:border-t-3 after:border-accent">Start a new book</h2>
+      <form class="grid gap-3 justify-items-start bg-surface p-3 rounded-base lg:max-w-text">
+        <div class="grid gap-1 w-full">
+          <label for="title" class="font-ui font-bold">Title</label>
+          <p class="text-error font-ui" id="title-error"><span aria-hidden="true">⚠</span> Please enter a title for your book.</p>
+          <input type="text" id="title" name="title" required aria-invalid="true" aria-describedby="title-error" class="w-full p-2 bg-surface text-text rounded-base font-ui focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus border-2 border-error">
+        </div>
+        <div class="grid gap-1 w-full">
+          <label for="genre" class="font-ui font-bold">Genre</label>
+          <select id="genre" name="genre" class="w-full p-2 bg-surface text-text rounded-base font-ui focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus border border-text">
+            <option>Fantasy</option>
+            <option>Drama</option>
+            <option>Action &amp; Sci-Fi</option>
+          </select>
+        </div>
+        <div class="grid gap-1 w-full">
+          <label for="description" class="font-ui font-bold">Short description (optional)</label>
+          <textarea id="description" name="description" rows="4" class="w-full p-2 bg-surface text-text rounded-base font-ui focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus border border-text"></textarea>
+        </div>
+        <button type="submit" class="inline-block py-2 px-3 rounded-base bg-accent text-on-accent font-ui font-bold no-underline cursor-pointer enabled:hover:bg-brand disabled:opacity-60 disabled:cursor-not-allowed focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus">Create book</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="faq-title">
+      <h2 id="faq-title" class="font-read text-h2 font-bold text-brand mb-3 after:block after:w-chapter after:mt-2 after:border-t-3 after:border-accent">Frequently asked questions</h2>
+      <details>
+        <summary class="p-2 font-ui font-bold cursor-pointer hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus">Where can I share a book?</summary>
+        <p class="px-2 pb-2">Open your book in Write and choose Share. Shared books appear in the other person's library.</p>
+      </details>
+      <details class="mt-2">
+        <summary class="p-2 font-ui font-bold cursor-pointer hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus">Where can I subscribe?</summary>
+        <p class="px-2 pb-2">In Plans on this page: choose Pro Reader or Pro Writer.</p>
+      </details>
+      <details class="mt-2">
+        <summary class="p-2 font-ui font-bold cursor-pointer hover:underline focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-focus">Can I group my books by topic?</summary>
+        <p class="px-2 pb-2">Yes. Every book has a genre (e.g. Fantasy, Drama), and your library can be grouped by genre.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="flex flex-wrap justify-between gap-3 p-4 bg-header-bg text-header-text font-ui">
+    <p>© 2026 PublishIT</p>
+    <nav aria-label="Footer">
+      <ul class="flex flex-wrap gap-3">
+        <li><a class="text-header-text underline decoration-1 hover:decoration-2 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-header-focus" href="#">About</a></li>
+        <li><a class="text-header-text underline decoration-1 hover:decoration-2 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-header-focus" href="#">Help</a></li>
+        <li><a class="text-header-text underline decoration-1 hover:decoration-2 focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-header-focus" href="#">Privacy</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>

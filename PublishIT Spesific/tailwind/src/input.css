@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+/* =========================================================
+   PublishIT · Home · Version B (Tailwind v4)
+   Tokens from spec section 3. "static" makes Tailwind print every
+   token, even ones no utility uses, so the dark block below can
+   change them all.
+   ========================================================= */
+@theme static {
+  /* Only our tokens: remove Tailwind's default colours, fonts, sizes,
+     radii, shadows and breakpoints */
+  --color-*: initial;
+  --font-*: initial;
+  --text-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --breakpoint-*: initial;
+
+  /* Colours (light) */
+  --color-text: #2b211b;
+  --color-bg: #fbf7f2;
+  --color-surface: #ffffff;
+  --color-brand: #6b2e1f;
+  --color-accent: #9c4520;
+  --color-on-accent: #ffffff;
+  --color-focus: #1d4ed8;
+  --color-error: #b42318;
+  --color-header-bg: #6b2e1f;
+  --color-header-text: #fbf7f2;
+  --color-header-focus: #fbf7f2;
+  --color-border-subtle: color-mix(in srgb, var(--color-text) 20%, transparent);
+  --color-cover-fantasy: #2f4a3a;
+  --color-cover-drama: #5a2a3a;
+  --color-cover-scifi: #1f3550;
+  --color-cover-text: #fbf7f2;
+  --color-cover-border: transparent;
+  --color-spine: rgb(0 0 0 / 0.25);
+  --color-highlight: #f6e9dc;
+
+  /* Fonts */
+  --font-read: Georgia, "Times New Roman", serif;
+  --font-ui: system-ui, sans-serif;
+
+  /* Font sizes (with their line-heights) */
+  --text-body: 1.125rem;
+  --text-body--line-height: 1.6;
+  --text-h1: 2.5rem;
+  --text-h1--line-height: 1.2;
+  --text-h2: 1.75rem;
+  --text-h2--line-height: 1.2;
+  --text-h3: 1.25rem;
+  --text-h3--line-height: 1.2;
+  --text-small: 0.875rem;
+  --text-logo: 1.5rem;
+  --text-cite: 1.75rem;
+  --text-cite--line-height: 1.2;
+
+  /* Spacing: p-1 … p-5, gap-1 … gap-5 etc. are the spec's --space-1 … --space-5 */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 1rem;
+  --spacing-4: 2rem;
+  --spacing-5: 4rem;
+  --spacing-spine: 0.75rem;
+  --spacing-chapter: 3rem;
+
+  /* Widths */
+  --container-page: 64rem;
+  --container-text: 65ch;
+
+  /* Radius and shadows */
+  --radius-base: 0.5rem;
+  --radius-book: 0.25rem 0.5rem 0.5rem 0.25rem;
+  --shadow-card: 0 1px 3px rgb(0 0 0 / 0.15);
+  --shadow-book: 4px 4px 0 rgb(0 0 0 / 0.2);
+  --shadow-book-hover: 6px 8px 0 rgb(0 0 0 / 0.25);
+
+  /* Breakpoints */
+  --breakpoint-md: 40rem;
+  --breakpoint-lg: 64rem;
+
+  /* Card hover move */
+  --default-transition-duration: 150ms;
+}
+
+/* Tailwind's reset gives every element "border: 0 solid". On <progress>
+   that makes Chrome drop the native bar (green fill, accent-color ignored).
+   No utility can give back the browser's own border, so this one rule does. */
+@layer base {
+  progress {
+    border: revert;
+  }
+}
+
+/* Dark values. Only the token values change (same as Version A). */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-text: #f1e7dc;
+    --color-bg: #241a14;
+    --color-surface: #3b2a20;
+    --color-brand: #e8b9a6;
+    --color-accent: #f0a77e;
+    --color-on-accent: #241a14;
+    --color-focus: #9cc3ff;
+    --color-error: #ff9b8f;
+    --color-header-bg: #1a120d;
+    --color-header-text: #f1e7dc;
+    --color-header-focus: #9cc3ff;
+    --color-highlight: #4a3527;
+    --color-cover-border: rgb(241 231 220 / 0.2);
+  }
+}
