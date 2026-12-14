@@ -1,0 +1,74 @@
+[
+  {
+    "id": "alice",
+    "title": "Alice's Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "genre": "fantasy",
+    "year": 1865,
+    "pages": 98,
+    "readable": true
+  },
+  {
+    "id": "harmes-hell-heir",
+    "title": "Harmes Hell – The Heir",
+    "author": "Haluk Şenocak",
+    "genre": "fantasy",
+    "year": 2026,
+    "pages": 310,
+    "readable": false
+  },
+  {
+    "id": "mother-earth",
+    "title": "Mother Earth",
+    "author": "Haluk Şenocak",
+    "genre": "drama",
+    "year": 2026,
+    "pages": 184,
+    "readable": false
+  },
+  {
+    "id": "the-last-score",
+    "title": "The Last Score",
+    "author": "Haluk Şenocak",
+    "genre": "scifi",
+    "year": 2026,
+    "pages": 226,
+    "readable": false
+  },
+  {
+    "id": "the-time-machine",
+    "title": "The Time Machine",
+    "author": "H. G. Wells",
+    "genre": "scifi",
+    "year": 1895,
+    "pages": 84,
+    "readable": false
+  },
+  {
+    "id": "the-long-walk",
+    "title": "The Long Walk",
+    "author": "Stephen King",
+    "genre": "drama",
+    "year": 1979,
+    "pages": 370,
+    "readable": false
+  },
+  {
+    "id": "a-game-of-thrones",
+    "title": "A Game of Thrones",
+    "author": "George R. R. Martin",
+    "genre": "fantasy",
+    "year": 1996,
+    "pages": 694,
+    "readable": false
+  },
+  {
+    "id": "a-clash-of-kings",
+    "title": "A Clash of Kings",
+    "author": "George R. R. Martin",
+    "genre": "fantasy",
+    "year": 1998,
+    "pages": 761,
+    "readable": false
+  }
+]

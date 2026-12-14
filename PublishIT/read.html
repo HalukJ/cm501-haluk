@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read Alice's Adventures in Wonderland by Lewis Carroll on PublishIt, on pages like a printed book.">
+  <title>Read: Alice's Adventures in Wonderland · PublishIt</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/reader.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 6.5C10 5 7 4.5 3 5v13c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5V5c-4-.5-7 0-9 1.5Zm-1 10.8C9.3 16.4 7.2 16 5 16.1V7c2.4-.1 4.4.3 6 1.3v9Zm8-1.2c-2.2-.1-4.3.3-6 1.2v-9c1.6-1 3.6-1.4 6-1.3v9.1Z"/></svg>
+      PublishIt
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="library.html">Library</a></li>
+        <li><a href="read.html" aria-current="page">Read</a></li>
+        <li><a href="write.html">Write</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-intro">
+      <h1 id="book-title">Alice's Adventures in Wonderland</h1>
+      <p id="book-byline">by Lewis Carroll, first published in 1865. This classic is in the public domain, so everyone may read it here for free.</p>
+    </div>
+
+    <section class="reader stack" aria-labelledby="chapter-title">
+      <h2 id="chapter-title">Chapter I: Down the Rabbit-Hole</h2>
+
+      <!-- Shown by js/reader.js. Without JavaScript the chapter below is normal text. -->
+      <div class="reader-controls" id="reader-controls" hidden>
+        <div class="actions">
+          <button type="button" id="prev-page"><span aria-hidden="true">← </span>Previous page</button>
+          <button type="button" id="next-page">Next page<span aria-hidden="true"> →</span></button>
+          <p class="result-count" id="page-status" role="status"></p>
+        </div>
+        <div class="actions">
+          <div class="inline-field">
+            <label for="text-size">Text size</label>
+            <select id="text-size">
+              <option value="1">Normal</option>
+              <option value="1.2">Large</option>
+              <option value="1.4">Extra large</option>
+            </select>
+          </div>
+          <div class="actions" id="speech-controls" hidden>
+            <button type="button" class="button-secondary" id="speak">Read aloud</button>
+            <button type="button" class="button-secondary" id="speak-stop" disabled>Stop</button>
+            <div class="inline-field">
+              <label for="speak-rate">Speed</label>
+              <select id="speak-rate">
+                <option value="0.8">Slow</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Fast</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <p class="hint" id="book-hint">Turn the page with the buttons, the arrow keys, a tap on the page, or drag the page like paper.</p>
+      </div>
+
+      <div class="book" id="book" tabindex="0" role="region" aria-label="Book pages" aria-describedby="book-hint" hidden></div>
+
+      <div class="notice notice-warning" id="empty-book" hidden>
+        <p><strong>There is no text yet.</strong> Write your first chapter, then open it here.</p>
+        <p><a class="button" href="write.html">Go to Write</a></p>
+      </div>
+
+      <div class="chapter-source chapter-text" id="chapter-source">
+        <p>Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, “and what is the use of a book,” thought Alice “without pictures or conversations?”</p>
+        <p>So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.</p>
+        <p>There was nothing so very remarkable in that; nor did Alice think it so very much out of the way to hear the Rabbit say to itself, “Oh dear! Oh dear! I shall be late!” (when she thought it over afterwards, it occurred to her that she ought to have wondered at this, but at the time it all seemed quite natural); but when the Rabbit actually took a watch out of its waistcoat-pocket, and looked at it, and then hurried on, Alice started to her feet, for it flashed across her mind that she had never before seen a rabbit with either a waistcoat-pocket, or a watch to take out of it, and burning with curiosity, she ran across the field after it, and fortunately was just in time to see it pop down a large rabbit-hole under the hedge.</p>
+        <p>In another moment down went Alice after it, never once considering how in the world she was to get out again.</p>
+        <p>The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down, so suddenly that Alice had not a moment to think about stopping herself before she found herself falling down a very deep well.</p>
+        <p>Either the well was very deep, or she fell very slowly, for she had plenty of time as she went down to look about her and to wonder what was going to happen next. First, she tried to look down and make out what she was coming to, but it was too dark to see anything; then she looked at the sides of the well, and noticed that they were filled with cupboards and book-shelves; here and there she saw maps and pictures hung upon pegs. She took down a jar from one of the shelves as she passed; it was labelled “ORANGE MARMALADE”, but to her great disappointment it was empty: she did not like to drop the jar for fear of killing somebody underneath, so managed to put it into one of the cupboards as she fell past it.</p>
+        <p>“Well!” thought Alice to herself, “after such a fall as this, I shall think nothing of tumbling down stairs! How brave they’ll all think me at home! Why, I wouldn’t say anything about it, even if I fell off the top of the house!” (Which was very likely true.)</p>
+        <p>Down, down, down. Would the fall never come to an end? “I wonder how many miles I’ve fallen by this time?” she said aloud. “I must be getting somewhere near the centre of the earth. Let me see: that would be four thousand miles down, I think—” (for, you see, Alice had learnt several things of this sort in her lessons in the schoolroom, and though this was not a very good opportunity for showing off her knowledge, as there was no one to listen to her, still it was good practice to say it over) “—yes, that’s about the right distance—but then I wonder what Latitude or Longitude I’ve got to?” (Alice had no idea what Latitude was, or Longitude either, but thought they were nice grand words to say.)</p>
+      </div>
+    </section>
+
+    <aside class="notice" role="note">
+      <p><strong>Coming in a later version:</strong> opening your own PDF books in this reader.</p>
+    </aside>
+
+    <p><a href="library.html">Back to the library</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 PublishIt · a CM501 student project</p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="styleguide.html">Style guide</a></li>
+        <li><a href="https://github.com/HalukJ/cm501-haluk">Source on GitHub</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>

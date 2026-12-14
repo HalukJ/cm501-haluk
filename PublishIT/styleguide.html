@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The PublishIt design system: colour tokens with contrast ratios, type scale, spacing, components with their states and breakpoints.">
+  <title>Style guide · PublishIt</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 6.5C10 5 7 4.5 3 5v13c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5V5c-4-.5-7 0-9 1.5Zm-1 10.8C9.3 16.4 7.2 16 5 16.1V7c2.4-.1 4.4.3 6 1.3v9Zm8-1.2c-2.2-.1-4.3.3-6 1.2v-9c1.6-1 3.6-1.4 6-1.3v9.1Z"/></svg>
+      PublishIt
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="library.html">Library</a></li>
+        <li><a href="read.html">Read</a></li>
+        <li><a href="write.html">Write</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-intro">
+      <h1>Style guide</h1>
+      <p class="lead">PublishIt is for readers and writers, mostly on phones. It should feel like a printed novel: cream paper, dark brown ink, a serif font and a calm page. In dark mode it feels like reading by lamplight.</p>
+      <p>All tokens are CSS custom properties in <code>:root</code> at the top of <code>styles.css</code>. Dark mode follows the system setting (<code>prefers-color-scheme: dark</code>) and only changes token values. Switch your system or DevTools to dark mode to see this page change.</p>
+    </div>
+
+    <section class="stack" aria-labelledby="colour-title">
+      <h2 id="colour-title">Colours</h2>
+      <p>Ratios are written as light / dark. Text needs at least 4.5 : 1, large text and UI parts (borders, focus rings) at least 3 : 1 (WCAG 1.4.3 and 1.4.11). I calculated every ratio with the WCAG formula.</p>
+      <ul class="token-list">
+        <li class="feature">
+          <span class="swatch swatch-text"></span>
+          <h3><code>--color-text</code></h3>
+          <p>Light #2b211b · Dark #f1e7dc. Body text.</p>
+          <p>On bg 14.7 / 14.0 · on surface 15.7 / 11.2 · on highlight 13.2 / 9.4</p>
+        </li>
+        <li class="feature">
+          <span class="swatch swatch-bg"></span>
+          <h3><code>--color-bg</code></h3>
+          <p>Light #fbf7f2 · Dark #241a14. Page background (“paper”).</p>
+        </li>
+        <li class="feature">
+          <span class="swatch swatch-surface"></span>
+          <h3><code>--color-surface</code></h3>
+          <p>Light #ffffff · Dark #3b2a20. Book pages, forms, tables, notices.</p>
+        </li>
+        <li class="feature">
+          <span class="swatch swatch-brand"></span>
+          <h3><code>--color-brand</code></h3>
+          <p>Light #6b2e1f · Dark #e8b9a6. Headings and button hover.</p>
+          <p>On bg 9.7 / 9.7 · on surface 10.3 / 7.8</p>
+        </li>
+        <li class="feature">
+          <span class="swatch swatch-accent"></span>
+          <h3><code>--color-accent</code></h3>
+          <p>Light #9c4520 · Dark #f0a77e. Links, buttons, selected chips.</p>
+          <p>On bg 6.0 / 8.5 · on surface 6.4 / 6.8 · on highlight 5.4 / 5.8 · button text (<code>--color-on-accent</code> #ffffff / #241a14) on it 6.4 / 8.5, on brand (hover) 10.3 / 9.7</p>
+        </li>
+        <li class="feature">
+          <span class="swatch swatch-focus"></span>
+          <h3><code>--color-focus</code></h3>
+          <p>Light #1d4ed8 · Dark #9cc3ff. Keyboard focus ring only.</p>
+          <p>On bg 6.3 / 9.5 · on surface 6.7 / 7.6</p>
+        </li>
+        <li class="feature">
+          <span class="swatch swatch-error"></span>
+          <h3><code>--color-error</code></h3>
+          <p>Light #b42318 · Dark #ff9b8f. Form errors, always with ⚠ and text.</p>
+          <p>On bg 6.2 / 8.4 · on surface 6.6 / 6.7</p>
+        </li>
+        <li class="feature">
+          <span class="swatch swatch-header"></span>
+          <h3><code>--color-header-bg</code></h3>
+          <p>Light #6b2e1f · Dark #1a120d. Header and footer, like a leather cover.</p>
+          <p>Header text (#fbf7f2 / #f1e7dc) 9.7 / 15.1 · header focus ring (#fbf7f2 / #9cc3ff) 9.7 / 10.3</p>
+        </li>
+        <li class="feature">
+          <span class="swatch swatch-highlight"></span>
+          <h3><code>--color-highlight</code></h3>
+          <p>Light #f6e9dc · Dark #4a3527. Highlighted plan, hover on secondary buttons and chips.</p>
+        </li>
+      </ul>
+      <p>Book covers keep their printed colours in both modes: fantasy #2f4a3a, drama #5a2a3a, sci-fi #1f3550. Cover text #fbf7f2 has 9.1, 10.8 and 11.7 : 1 on them. In dark mode covers get a thin light border (<code>--color-cover-border</code>) so they stand out from the dark page.</p>
+    </section>
+
+    <section class="stack" aria-labelledby="type-title">
+      <h2 id="type-title">Typography</h2>
+      <p>Two system fonts, no web fonts (nothing extra to download): Georgia for reading text and headings, because it feels like a printed book; <span class="font-ui">system-ui</span> for navigation, buttons, forms and tables, because interface text should look like the user's device. Headings grow with the screen with <code>clamp()</code>.</p>
+      <div class="table-box" role="region" aria-labelledby="type-caption" tabindex="0">
+        <table>
+          <caption id="type-caption">Type scale (line height 1.6 for text, 1.2 for headings)</caption>
+          <thead>
+            <tr><th scope="col">Token</th><th scope="col">Size</th><th scope="col">Sample</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><code>--size-h1</code></th><td>clamp(2rem, 1.4rem + 2.5vw, 3rem)</td><td><span class="type-h1">Heading 1</span></td></tr>
+            <tr><th scope="row"><code>--size-h2</code></th><td>clamp(1.5rem, 1.25rem + 1vw, 2rem)</td><td><span class="type-h2">Heading 2</span></td></tr>
+            <tr><th scope="row"><code>--size-h3</code></th><td>1.25rem</td><td><span class="type-h3">Heading 3</span></td></tr>
+            <tr><th scope="row"><code>--size-body</code></th><td>1.125rem</td><td>Body text for reading</td></tr>
+            <tr><th scope="row"><code>--size-small</code></th><td>0.875rem</td><td><span class="type-small">Small: tags, hints, page numbers</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Paragraphs are at most <code>--measure</code> (65ch) wide, so a line has about 45–75 characters.</p>
+    </section>
+
+    <section class="stack" aria-labelledby="space-title">
+      <h2 id="space-title">Spacing</h2>
+      <p>Every margin, padding and gap uses one of these five steps.</p>
+      <div class="table-box" role="region" aria-labelledby="space-caption" tabindex="0">
+        <table>
+          <caption id="space-caption">Spacing scale</caption>
+          <thead>
+            <tr><th scope="col">Token</th><th scope="col">Size</th><th scope="col">Used for</th><th scope="col">Bar</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row"><code>--space-1</code></th><td>0.25rem</td><td>label to field, tag padding</td><td><span class="space-bar space-bar-1"></span></td></tr>
+            <tr><th scope="row"><code>--space-2</code></th><td>0.5rem</td><td>button padding (top/bottom), chips</td><td><span class="space-bar space-bar-2"></span></td></tr>
+            <tr><th scope="row"><code>--space-3</code></th><td>1rem</td><td>page padding on phones, inside cards</td><td><span class="space-bar space-bar-3"></span></td></tr>
+            <tr><th scope="row"><code>--space-4</code></th><td>2rem</td><td>between cards, inside book pages</td><td><span class="space-bar space-bar-4"></span></td></tr>
+            <tr><th scope="row"><code>--space-5</code></th><td>4rem</td><td>between sections</td><td><span class="space-bar space-bar-5"></span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="stack" aria-labelledby="components-title">
+      <h2 id="components-title">Components and states</h2>
+      <p>Each component looks the same on every page. The hover and focus examples below are fixed copies of the real states; point at the real buttons or press Tab to try them.</p>
+
+      <h3>Button</h3>
+      <div class="sample-row">
+        <button type="button">Default</button>
+        <button type="button" class="is-hover">Hover</button>
+        <button type="button" class="is-focus">Focus</button>
+        <button type="button" disabled>Disabled</button>
+      </div>
+      <div class="sample-row">
+        <a class="button button-secondary" href="#components-title">Secondary</a>
+        <a class="button button-secondary is-hover" href="#components-title">Secondary hover</a>
+      </div>
+      <p>Hover: background changes from accent to brand. Focus: 3px ring in <code>--color-focus</code>, 2px offset. Disabled: real <code>disabled</code> attribute, 60 % opacity, skipped by Tab.</p>
+
+      <h3>Link and navigation</h3>
+      <p><a href="#components-title">A normal link</a> is underlined; on hover the line gets thicker. In the header the current page is bold with a 3px line under it and has <code>aria-current="page"</code>, so it is not marked by colour only.</p>
+
+      <h3>Book cover card</h3>
+      <ul class="demo-covers">
+        <li>
+          <article class="card cover-fantasy">
+            <p class="card-tags"><span class="tag">Fantasy</span></p>
+            <h4><a href="read.html">Default</a></h4>
+            <p class="author">2 : 3, spine on the left</p>
+          </article>
+        </li>
+        <li>
+          <article class="card cover-drama is-hover">
+            <p class="card-tags"><span class="tag">Drama</span></p>
+            <h4>Hover</h4>
+            <p class="author">moves up, bigger shadow</p>
+          </article>
+        </li>
+        <li>
+          <article class="card cover-scifi is-focus">
+            <p class="card-tags"><span class="tag">Action &amp; Sci-Fi</span></p>
+            <h4>Focus</h4>
+            <p class="author">ring around the whole cover</p>
+          </article>
+        </li>
+      </ul>
+      <p>With <code>prefers-reduced-motion: reduce</code> the card does not move, only the shadow changes. The focus ring sits outside the cover, on the page background, where it has 6.3 / 9.5 : 1.</p>
+
+      <h3>Form field</h3>
+      <div class="form">
+        <div class="field">
+          <label for="demo-default">Default field</label>
+          <p class="hint" id="demo-default-hint">A hint under the label.</p>
+          <input type="text" id="demo-default" aria-describedby="demo-default-hint">
+        </div>
+        <div class="field">
+          <label for="demo-error">Field with an error</label>
+          <p class="error" id="demo-error-msg"><span aria-hidden="true">⚠ </span>Error: Enter a title for your book.</p>
+          <input type="text" id="demo-error" aria-invalid="true" aria-describedby="demo-error-msg">
+        </div>
+        <div class="field">
+          <label for="demo-disabled">Disabled field</label>
+          <select id="demo-disabled" disabled><option>Choose a genre</option></select>
+        </div>
+      </div>
+      <p>Error state: 2px border in <code>--color-error</code>, ⚠ icon and text above the field, <code>aria-invalid="true"</code> and <code>aria-describedby</code>.</p>
+
+      <h3>Filter chip</h3>
+      <div class="chips">
+        <button type="button" class="chip" aria-pressed="false">Not selected</button>
+        <button type="button" class="chip" aria-pressed="true">Selected</button>
+      </div>
+      <p>Selected chips are filled, bold, show a ✓ and have <code>aria-pressed="true"</code>.</p>
+
+      <h3>Notice</h3>
+      <aside class="notice" role="note"><p><strong>Info:</strong> blue line on the left.</p></aside>
+      <aside class="notice notice-warning" role="note"><p><strong>Warning:</strong> accent line on the left.</p></aside>
+      <p>Notices always start with a word (“Info:”, “Warning:”), so the colour is not the only signal.</p>
+
+      <h3>Open book</h3>
+      <p>Two pages side by side when its own box is at least 44rem wide, one page below that. See it on <a href="read.html">Read</a> and on the home page.</p>
+    </section>
+
+    <section class="stack" aria-labelledby="bp-title">
+      <h2 id="bp-title">Breakpoints</h2>
+      <div class="table-box" role="region" aria-labelledby="bp-caption" tabindex="0">
+        <table>
+          <caption id="bp-caption">Layout changes (mobile first)</caption>
+          <thead>
+            <tr><th scope="col">From</th><th scope="col">What changes</th><th scope="col">Why there</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">0 (320 px)</th><td>one column, header wraps, page padding <code>--space-3</code></td><td>phones first: most readers use a phone</td></tr>
+            <tr><th scope="row">40rem</th><td>covers and feature cards in 2 columns, more padding</td><td>two covers of about 16rem plus the gap fit</td></tr>
+            <tr><th scope="row">64rem</th><td>3 columns, home intro gets a shelf of covers next to the text</td><td>three covers fit; main stops growing at 64rem</td></tr>
+            <tr><th scope="row">container 44rem</th><td>open book shows two pages</td><td>each page needs about 20rem for a readable line; a container query works wherever the book is placed</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 PublishIt · a CM501 student project</p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="styleguide.html" aria-current="page">Style guide</a></li>
+        <li><a href="https://github.com/HalukJ/cm501-haluk">Source on GitHub</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>

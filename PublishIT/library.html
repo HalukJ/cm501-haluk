@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse the PublishIt library: filter books by genre or search by title and author.">
+  <title>Library · PublishIt</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/library.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 6.5C10 5 7 4.5 3 5v13c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5V5c-4-.5-7 0-9 1.5Zm-1 10.8C9.3 16.4 7.2 16 5 16.1V7c2.4-.1 4.4.3 6 1.3v9Zm8-1.2c-2.2-.1-4.3.3-6 1.2v-9c1.6-1 3.6-1.4 6-1.3v9.1Z"/></svg>
+      PublishIt
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="library.html" aria-current="page">Library</a></li>
+        <li><a href="read.html">Read</a></li>
+        <li><a href="write.html">Write</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="page-intro">
+      <h1>Library</h1>
+      <p>Every book in PublishIt, from classics you can read today to new books by our writers.</p>
+    </div>
+
+    <section class="stack" aria-labelledby="books-title">
+      <h2 id="books-title">All books</h2>
+
+      <!-- Shown by js/library.js. Without JavaScript all 8 books stay visible. -->
+      <search class="filters" id="filters" hidden>
+        <div class="field">
+          <label for="search">Search by title or author</label>
+          <input type="search" id="search" name="q" autocomplete="off">
+        </div>
+        <div class="stack">
+          <p class="chips-label" id="genre-label">Genre</p>
+          <div class="chips" role="group" aria-labelledby="genre-label">
+            <button type="button" class="chip" data-genre="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-genre="fantasy" aria-pressed="false">Fantasy</button>
+            <button type="button" class="chip" data-genre="drama" aria-pressed="false">Drama</button>
+            <button type="button" class="chip" data-genre="scifi" aria-pressed="false">Action &amp; Sci-Fi</button>
+          </div>
+        </div>
+      </search>
+
+      <p class="result-count" id="count" role="status"></p>
+
+      <div class="notice notice-warning" id="empty" hidden>
+        <p><strong>No books found.</strong> No book matches your search and genre.</p>
+        <button type="button" class="button-secondary" id="reset">Show all books</button>
+      </div>
+
+      <ul class="card-grid" id="books">
+        <li data-genre="fantasy">
+          <article class="card cover-fantasy">
+            <p class="card-tags"><span class="tag">Fantasy</span><span class="tag">Read now</span></p>
+            <h3><a href="read.html">Alice's Adventures in Wonderland</a></h3>
+            <p class="author">by Lewis Carroll</p>
+          </article>
+        </li>
+        <li data-genre="fantasy">
+          <article class="card cover-fantasy">
+            <p class="card-tags"><span class="tag">Fantasy</span></p>
+            <h3>Harmes Hell – The Heir</h3>
+            <p class="author">by Haluk Şenocak</p>
+          </article>
+        </li>
+        <li data-genre="drama">
+          <article class="card cover-drama">
+            <p class="card-tags"><span class="tag">Drama</span></p>
+            <h3>Mother Earth</h3>
+            <p class="author">by Haluk Şenocak</p>
+          </article>
+        </li>
+        <li data-genre="scifi">
+          <article class="card cover-scifi">
+            <p class="card-tags"><span class="tag">Action &amp; Sci-Fi</span></p>
+            <h3>The Last Score</h3>
+            <p class="author">by Haluk Şenocak</p>
+          </article>
+        </li>
+        <li data-genre="scifi">
+          <article class="card cover-scifi">
+            <p class="card-tags"><span class="tag">Action &amp; Sci-Fi</span></p>
+            <h3>The Time Machine</h3>
+            <p class="author">by H. G. Wells</p>
+          </article>
+        </li>
+        <li data-genre="drama">
+          <article class="card cover-drama">
+            <p class="card-tags"><span class="tag">Drama</span></p>
+            <h3>The Long Walk</h3>
+            <p class="author">by Stephen King</p>
+          </article>
+        </li>
+        <li data-genre="fantasy">
+          <article class="card cover-fantasy">
+            <p class="card-tags"><span class="tag">Fantasy</span></p>
+            <h3>A Game of Thrones</h3>
+            <p class="author">by George R. R. Martin</p>
+          </article>
+        </li>
+        <li data-genre="fantasy">
+          <article class="card cover-fantasy">
+            <p class="card-tags"><span class="tag">Fantasy</span></p>
+            <h3>A Clash of Kings</h3>
+            <p class="author">by George R. R. Martin</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 PublishIt · a CM501 student project</p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="styleguide.html">Style guide</a></li>
+        <li><a href="https://github.com/HalukJ/cm501-haluk">Source on GitHub</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PublishIt is an e-book app for readers and writers: read books on pages like a printed book and write your own.">
+  <title>Home · PublishIt</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 6.5C10 5 7 4.5 3 5v13c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5V5c-4-.5-7 0-9 1.5Zm-1 10.8C9.3 16.4 7.2 16 5 16.1V7c2.4-.1 4.4.3 6 1.3v9Zm8-1.2c-2.2-.1-4.3.3-6 1.2v-9c1.6-1 3.6-1.4 6-1.3v9.1Z"/></svg>
+      PublishIt
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="library.html">Library</a></li>
+        <li><a href="read.html">Read</a></li>
+        <li><a href="write.html">Write</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="stack">
+        <h1 id="intro-title">Read like a book. Write like an author.</h1>
+        <p class="lead">PublishIt turns your e-books into pages you can read like a printed book, and gives writers a calm place to start their own.</p>
+        <div class="actions">
+          <a class="button" href="library.html">Open the library</a>
+          <a class="button button-secondary" href="write.html">Start writing</a>
+        </div>
+      </div>
+      <div class="shelf" aria-hidden="true">
+        <div class="card cover-fantasy"><p class="author">Fantasy</p><p class="author">Alice's Adventures in Wonderland</p><p class="author">Lewis Carroll</p></div>
+        <div class="card cover-scifi"><p class="author">Sci-Fi</p><p class="author">The Time Machine</p><p class="author">H. G. Wells</p></div>
+        <div class="card cover-drama"><p class="author">Drama</p><p class="author">Mother Earth</p><p class="author">Haluk Şenocak</p></div>
+      </div>
+    </section>
+
+    <section class="open-book stack" aria-labelledby="continue-title">
+      <h2 id="continue-title">Continue reading</h2>
+      <div class="spread">
+        <div class="book-page book-cover-page">
+          <p><cite>Alice's Adventures in Wonderland</cite></p>
+          <p>by Lewis Carroll</p>
+        </div>
+        <div class="book-page">
+          <p>Chapter I: Down the Rabbit-Hole. Turn the pages like paper, or let PublishIt read the chapter to you.</p>
+          <div class="progress">
+            <label for="reading-progress" id="reading-label">Not started yet</label>
+            <progress id="reading-progress" value="0" max="100">0 %</progress>
+          </div>
+          <a class="button" href="read.html">Continue reading</a>
+        </div>
+      </div>
+    </section>
+
+    <aside class="notice" role="note">
+      <p><strong>Info:</strong> This is a front-end demo. Books, plans and the texts you write are examples and are not saved.</p>
+    </aside>
+
+    <section class="stack" aria-labelledby="library-title">
+      <h2 id="library-title">From your library</h2>
+      <ul class="card-grid">
+        <li>
+          <article class="card cover-fantasy">
+            <p class="card-tags"><span class="tag">Fantasy</span><span class="tag">Read now</span></p>
+            <h3><a href="read.html">Alice's Adventures in Wonderland</a></h3>
+            <p class="author">by Lewis Carroll</p>
+          </article>
+        </li>
+        <li>
+          <article class="card cover-drama">
+            <p class="card-tags"><span class="tag">Drama</span></p>
+            <h3>Mother Earth</h3>
+            <p class="author">by Haluk Şenocak</p>
+          </article>
+        </li>
+        <li>
+          <article class="card cover-scifi">
+            <p class="card-tags"><span class="tag">Action &amp; Sci-Fi</span></p>
+            <h3>The Last Score</h3>
+            <p class="author">by Haluk Şenocak</p>
+          </article>
+        </li>
+      </ul>
+      <p><a href="library.html">See all 8 books in the library</a></p>
+    </section>
+
+    <section aria-labelledby="how-title">
+      <h2 id="how-title">One place for readers and writers</h2>
+      <ul class="feature-grid">
+        <li class="feature">
+          <span class="feature-icon" aria-hidden="true">📖</span>
+          <h3>Read on real pages</h3>
+          <p>Turn the pages like paper: drag, tap or use the arrow keys. Two pages on wide screens, one on a phone.</p>
+        </li>
+        <li class="feature">
+          <span class="feature-icon" aria-hidden="true">✍️</span>
+          <h3>Write your own book</h3>
+          <p>Create a book, write your first chapter, hear it read aloud and open it as a real book.</p>
+        </li>
+        <li class="feature">
+          <span class="feature-icon" aria-hidden="true">🔊</span>
+          <h3>Made for every reader</h3>
+          <p>Keyboard, screen reader and zoom work on every page, and PublishIt can read any book aloud, also the one you write.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="plans-title">
+      <h2 id="plans-title">Plans</h2>
+      <div class="table-box" role="region" aria-labelledby="plans-caption" tabindex="0">
+        <table>
+          <caption id="plans-caption">PublishIt plans, price per month</caption>
+          <thead>
+            <tr>
+              <td></td>
+              <th scope="col">Free</th>
+              <th scope="col">Pro Reader</th>
+              <th scope="col" class="your-plan your-plan-head">Pro Writer (example plan)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Price</th>
+              <td>0 €</td>
+              <td>10 €</td>
+              <td class="your-plan">5 €</td>
+            </tr>
+            <tr>
+              <th scope="row">Uploaded books</th>
+              <td>4</td>
+              <td>unlimited</td>
+              <td class="your-plan">4</td>
+            </tr>
+            <tr>
+              <th scope="row">Read books shared with you</th>
+              <td><span aria-hidden="true">✓</span><span class="visually-hidden">yes</span></td>
+              <td><span aria-hidden="true">✓</span><span class="visually-hidden">yes</span></td>
+              <td class="your-plan"><span aria-hidden="true">✓</span><span class="visually-hidden">yes</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Write and share your own books</th>
+              <td>1 book</td>
+              <td><span aria-hidden="true">—</span><span class="visually-hidden">no</span></td>
+              <td class="your-plan">unlimited</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq-title">
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <details>
+        <summary>Can I read a book like a printed one?</summary>
+        <p>Yes. Open a book under Read: on a wide screen you see two pages side by side, on a phone one page.</p>
+      </details>
+      <details>
+        <summary>Where do I start a new book?</summary>
+        <p>Choose Write in the menu, give your book a title and a genre, and create it.</p>
+      </details>
+      <details>
+        <summary>Can I find books by genre?</summary>
+        <p>Yes. In the Library every book has a genre, and you can filter by genre or search by title and author.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 PublishIt · a CM501 student project</p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="styleguide.html">Style guide</a></li>
+        <li><a href="https://github.com/HalukJ/cm501-haluk">Source on GitHub</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>
